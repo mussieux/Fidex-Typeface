@@ -16,3 +16,7 @@ You can use the font for personal projects at no cost. You can use the font in p
 This requirement also applies to embedded copies of the font.
 
 Read the [font license](LICENSE.txt) and the [use terms](Fidex-Use-Terms.txt) for the distribution and embedding requirements.
+
+## Contact
+
+For permission to use Fidex in logos or branding, contact [Mussie UX on Instagram (@mussie.ux)](https://instagram.com/mussie.ux).
