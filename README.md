@@ -10,8 +10,9 @@ Fidex Regular is a Latin display typeface. Ge'ez letterforms inspired its design
 
 ## License
 
-Rendra Labs LLC owns the copyright in the font software.
+Mussie UX owns the copyright in the font software.
 
-You can use the font for personal projects at no cost. You can use the font in products that you sell. Do not use the font in logos or branding.
+You can use the font for personal projects at no cost. You can use the font in products that you sell. You must get permission from Mussie UX before you use the font in logos or branding.
+This requirement also applies to embedded copies of the font.
 
 Read the [font license](LICENSE.txt) and the [use terms](Fidex-Use-Terms.txt) for the distribution and embedding requirements.
